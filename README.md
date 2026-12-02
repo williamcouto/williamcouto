@@ -2,7 +2,7 @@
 ### Redes de Computadores e Infraestrutura
 
 ## About Me 
-Desenvolvedor Backend com foco na criação de APIs, automações e ferramentas de comando (CLI), buscando um código limpo e boas práticas de resolução de problemas e organização.
+Focado na criação de projetos práticos envolvendo redes, Cloud, Linux, automações e conhecimentos complementares de programação, sempre buscando boas práticas de resolução de problemas e organização de sistemas.
 
 ### Stacks & Tools
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Javascript](https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=for-the-badge&logo=JavaScript&logoColor=black) ![](https://img.shields.io/badge/Git-F05032.svg?style=for-the-badge&logo=Git&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
