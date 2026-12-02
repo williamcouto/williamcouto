@@ -1,5 +1,5 @@
 # Olá, sou William! 
-### Backend Developer
+### Redes de Computadores e Infraestrutura
 
 ## About Me 
 Desenvolvedor Backend com foco na criação de APIs, automações e ferramentas de comando (CLI), buscando um código limpo e boas práticas de resolução de problemas e organização.
